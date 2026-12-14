@@ -1,0 +1,191 @@
+1	Dar9fkqMO9J	נעוצים
+2	DTdccxUjHzO	נעוצים
+3	DfmsDbuhpfU	נעוצים
+4	Dg5YXpJlayC	חדש (מתעדכן לבד)
+5	Dg5i9guB4kl	חדש (מתעדכן לבד)
+6	Dg5hykfvrBh	חדש (מתעדכן לבד)
+7	DbTHV3vsswD	הוכחה
+8	DWvjkLCty6o	הוכחה
+9	De4h7eqtGfK	הוכחה
+10	DgxAR7AB7Ih	הכי חזקים החודש
+11	DgXQgUaAiiT	הכי חזקים החודש
+12	Dgr2pWYgRSD	הכי חזקים החודש
+13	DgnE1HOjHNt	הכי חזקים החודש
+14	Dgms8sOhwfb	הכי חזקים החודש
+15	Dg4umF0qofd	הכי חזקים החודש
+16	DgDTO8siBm5	מי אני
+17	DgnWVX-FAUz	מי אני
+18	DgIdXZqlehy	מי אני
+19	Dgk0qVrOdoS	תוצאות לקוחות
+20	DgUns3ateut	תוצאות לקוחות
+21	DgSy8p9JVug	תוצאות לקוחות
+22	DQl40bkDMu3	הכי חזקים בכל הזמנים
+23	DQcUDfrDDpQ	הכי חזקים בכל הזמנים
+24	DVoWkmMDApy	הכי חזקים בכל הזמנים
+25	DQY-mcmjNaF	הכי חזקים בכל הזמנים
+26	DSsZs_ZjFmZ	הכי חזקים בכל הזמנים
+27	DMFD8QatLD4	הכי חזקים בכל הזמנים
+28	DQKErxjDHFv	הכי חזקים בכל הזמנים
+29	DEc2lEVoi2A	הכי חזקים בכל הזמנים
+30	DQ4fj2pDIC0	הכי חזקים בכל הזמנים
+31	DRKjbFwDPN_	הכי חזקים בכל הזמנים
+32	DQmoSjpjFHI	הכי חזקים בכל הזמנים
+33	DL2eOo7KayR	הכי חזקים בכל הזמנים
+34	DQeNTZvjOCm	הכי חזקים בכל הזמנים
+35	DLxUjYdigkP	הכי חזקים בכל הזמנים
+36	DMIfxl-CgGv	הכי חזקים בכל הזמנים
+37	DL7n4hpJqw7	הכי חזקים בכל הזמנים
+38	DAgZIyDIJbQ	הכי חזקים בכל הזמנים
+39	DC8324wMd19	הכי חזקים בכל הזמנים
+40	DZ-PMihMrQY	הכי חזקים בכל הזמנים
+41	DCTszF-Ito8	הכי חזקים בכל הזמנים
+42	Dbp3_ngIrbl	הכי חזקים בכל הזמנים
+43	DQXBMv-jJZq	הכי חזקים בכל הזמנים
+44	DQ7OqMkjLyz	הכי חזקים בכל הזמנים
+45	DQ9H88KDGDC	הכי חזקים בכל הזמנים
+46	DZsHsibslWg	הכי חזקים בכל הזמנים
+47	DcvoMr3s8_v	הכי חזקים בכל הזמנים
+48	DcQhnFksGB1	הכי חזקים בכל הזמנים
+49	DRRn7MsjDts	הכי חזקים בכל הזמנים
+50	DScRXrvDBkp	הכי חזקים בכל הזמנים
+51	DQpGOzhDFMI	הכי חזקים בכל הזמנים
+52	DgdKcGkFPpp	השראה
+53	Df7u4-IFczZ	השראה
+54	DgqGcOwjB_d	השראה
+55	Dfz2WrRMNrG	מכירות
+56	DgAxgrSBfAS	מכירות
+57	DghcjnvuaX3	מכירות
+58	DgsgUaVFXXS	מי אני
+59	DgafYFcFLZ6	מי אני
+60	DgxzY0lAK4Y	מי אני
+61	DgM9mepy1-T	שיווק
+62	DgcaAYxpzD8	שיווק
+63	DgZ1FvGlCbP	שיווק
+64	DgdPAxAB8D9	תוצאות לקוחות
+65	DgX6ab6zpk9	תוצאות לקוחות
+66	DgvQkniRsxk	תוצאות לקוחות
+67	DgPbLozBbhu	מכירות
+68	DgzeDdcNO5L	מכירות
+69	Dgfx7gBOTsS	מכירות
+70	DgF41AYNv7S	ניהול
+71	Dgp8UfZCbcw	ניהול
+72	Df5Lr-2Be9z	ניהול
+73	DgNwXuJoR50	מכירות
+74	DgubuZWlMkP	מכירות
+75	DfzixKUlXB2	מ־16.11
+76	DfxYcDNJ4wR	מ־16.11
+77	Dfuv7mxBCle	מ־16.11
+78	DbQjxMjMmnC	המשך הסדר של 16.11
+79	DBomUMXofma	המשך הסדר של 16.11
+80	C4LN6qdIS6h	המשך הסדר של 16.11
+81	DZ4g8wdsWJj	המשך הסדר של 16.11
+82	DbplueLIzDY	המשך הסדר של 16.11
+83	C_KkwOGo8DY	המשך הסדר של 16.11
+84	DQzf1GYjFQF	המשך הסדר של 16.11
+85	DCmc1W_oIj1	המשך הסדר של 16.11
+86	DBbqNtmobHi	המשך הסדר של 16.11
+87	DDCuGCGIaMO	המשך הסדר של 16.11
+88	DayQ7J4M67U	המשך הסדר של 16.11
+89	C2Fk_vysdLd	המשך הסדר של 16.11
+90	DG3SL2ys4b_	המשך הסדר של 16.11
+91	DXWUwZctMOo	המשך הסדר של 16.11
+92	DCCUgzjISdu	המשך הסדר של 16.11
+93	DBtv8hovWT-	המשך הסדר של 16.11
+94	DDuBGj-Mzee	המשך הסדר של 16.11
+95	DP5yMD6DLdd	המשך הסדר של 16.11
+96	DQUf0yPjKqq	המשך הסדר של 16.11
+97	DSiEvjyDIeP	המשך הסדר של 16.11
+98	DQuStW2DLLV	המשך הסדר של 16.11
+99	DQjTe97jPe4	המשך הסדר של 16.11
+100	DQpH7ZOjOEV	המשך הסדר של 16.11
+101	DSacCpNDC4O	המשך הסדר של 16.11
+102	DYPeu7ZN839	המשך הסדר של 16.11
+103	DHWZ22Ms-NM	המשך הסדר של 16.11
+104	C1ARctiLJbW	המשך הסדר של 16.11
+105	DbikqdksQ9N	המשך הסדר של 16.11
+106	DbnVRdrMjM8	המשך הסדר של 16.11
+107	Dd028fwh14b	המשך הסדר של 16.11
+108	DDNBScFIzcg	המשך הסדר של 16.11
+109	C1RR2rGIaO2	המשך הסדר של 16.11
+110	DMnZQHqBf4U	המשך הסדר של 16.11
+111	DWqUyuojK4i	המשך הסדר של 16.11
+112	DEu9zIAoWN1	המשך הסדר של 16.11
+113	DRIDK0fjKig	המשך הסדר של 16.11
+114	DXEUybKM2QL	המשך הסדר של 16.11
+115	DC6UUy1M4P7	המשך הסדר של 16.11
+116	DZVId6lsBEt	המשך הסדר של 16.11
+117	DXgbP1SNs36	המשך הסדר של 16.11
+118	Da_T9vXsTXn	המשך הסדר של 16.11
+119	DaQhApjDTbV	המשך הסדר של 16.11
+120	DGgHDSyMMSQ	המשך הסדר של 16.11
+121	DEiBZVIs4NV	המשך הסדר של 16.11
+122	DW00qD3N7Kj	המשך הסדר של 16.11
+123	DRCLT97jPVd	המשך הסדר של 16.11
+124	DRAWBw_jHAh	המשך הסדר של 16.11
+125	DSkjTWmDP1R	המשך הסדר של 16.11
+126	DbGPdIOsiwD	המשך הסדר של 16.11
+127	DRNF941DM7Q	המשך הסדר של 16.11
+128	DbVsljysN7V	המשך הסדר של 16.11
+129	DbYSPXrM1Oh	המשך הסדר של 16.11
+130	DFSdG48MI8H	המשך הסדר של 16.11
+131	DblFQszMXMF	המשך הסדר של 16.11
+132	DbnuYs8MFPh	המשך הסדר של 16.11
+133	DYaHEJctpiv	המשך הסדר של 16.11
+134	C2b_zbbM_UC	המשך הסדר של 16.11
+135	C1Wi1SJIqc5	המשך הסדר של 16.11
+136	DM7Iqz0tmbt	המשך הסדר של 16.11
+137	DeuLUBaBn3V	המשך הסדר של 16.11
+138	DeMsZHOBhSm	המשך הסדר של 16.11
+139	DP_vNYyDJOX	המשך הסדר של 16.11
+140	C0rAj3ONGR_	המשך הסדר של 16.11
+141	DOv8D1ADNBz	המשך הסדר של 16.11
+142	DQ_r1XDDRwV	המשך הסדר של 16.11
+143	DeB_tuqDpJL	המשך הסדר של 16.11
+144	DbGOfmQssPs	המשך הסדר של 16.11
+145	DdQzevlsBFI	המשך הסדר של 16.11
+146	Dbs2eg5iruh	המשך הסדר של 16.11
+147	DbqR7Rki3HS	המשך הסדר של 16.11
+148	DcbgwlhsdtL	המשך הסדר של 16.11
+149	DePApMEtQ2W	המשך הסדר של 16.11
+150	Db3K-e5siee	המשך הסדר של 16.11
+151	DcgSNxiMpeQ	המשך הסדר של 16.11
+152	DYsJOk_trBq	המשך הסדר של 16.11
+153	DXMxEBLt1V_	המשך הסדר של 16.11
+154	DVq4NMqjH6k	המשך הסדר של 16.11
+155	De6_h-olKw8	המשך הסדר של 16.11
+156	Debi3-CNlC-	המשך הסדר של 16.11
+157	DXG2xGPNfog	המשך הסדר של 16.11
+158	DZ2nVB6sfkn	המשך הסדר של 16.11
+159	DZa8sw8DCEY	המשך הסדר של 16.11
+160	DeJXE1rigum	המשך הסדר של 16.11
+161	DeRNRENDlDY	המשך הסדר של 16.11
+162	Da2zgwstg8K	המשך הסדר של 16.11
+163	Deo51gKlXGU	המשך הסדר של 16.11
+164	DcY7tissLY1	המשך הסדר של 16.11
+165	DXMg89aCEMe	המשך הסדר של 16.11
+166	DepAkOKh2Ma	המשך הסדר של 16.11
+167	De7Wzs2ij_7	המשך הסדר של 16.11
+168	Det8sswCMuZ	המשך הסדר של 16.11
+169	DeW8AkplY6C	המשך הסדר של 16.11
+170	DfrRapNlYqv	המשך הסדר של 16.11
+171	DD9MGDAIGFr	המשך הסדר של 16.11
+172	DewoQ35D2ct	המשך הסדר של 16.11
+173	DdghiWvjERt	המשך הסדר של 16.11
+174	DeMC2BJDGew	המשך הסדר של 16.11
+175	DeZMJ26jhQb	המשך הסדר של 16.11
+176	DdGnhc3xviv	המשך הסדר של 16.11
+177	DdB_BqJNbuM	המשך הסדר של 16.11
+178	Dd6qVVBBwDu	המשך הסדר של 16.11
+179	DeEXqvzBNJM	המשך הסדר של 16.11
+180	Dd_AUD_BH5x	המשך הסדר של 16.11
+181	DeWYFU5hHBY	המשך הסדר של 16.11
+182	DeRIx0-BJqD	המשך הסדר של 16.11
+183	De7TnAYFPHO	המשך הסדר של 16.11
+184	DfSLBGZlNoX	המשך הסדר של 16.11
+185	De9kSiHlI1X	המשך הסדר של 16.11
+186	DfAWnflkvVQ	המשך הסדר של 16.11
+187	Dfo9I9UOCOe	המשך הסדר של 16.11
+188	DfDHCrFgpsG	המשך הסדר של 16.11
+189	Dfh7bPyDl31	המשך הסדר של 16.11
+190	DffSYvoBfMw	המשך הסדר של 16.11
+191	De_TFJynSxi	המשך הסדר של 16.11
